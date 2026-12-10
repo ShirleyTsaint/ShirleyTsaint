@@ -21,7 +21,7 @@ Building at the intersection of **pre-tax & lifestyle accounts (FSA/HSA/LSA)**, 
 #### Connect
 - **LinkedIn:** [linkedin.com/in/shirleytoussaint](https://www.linkedin.com/in/shirleytoussaint)
 - **Location:** NYC
-```
+
 
 
 
