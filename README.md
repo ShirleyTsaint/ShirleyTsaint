@@ -11,6 +11,10 @@ Building at the intersection of **pre-tax & lifestyle accounts (FSA/HSA/LSA)**, 
 - **Applied Optimization:** Using mathematical modeling and rapid prototyping to test real-world benefit and payment flows.
 
 ---
+#### Builder Spotlight
+<p align="center">
+  <img src="./IMG_8790.jpeg" alt="SheBuilds x Lovable Certificate — Shirley Toussaint" width="100%" />
+</p>
 
 #### Tech Stack
 - **AI & Developer Ecosystem:** `Google Gemini (Hydrogen,Neon)` · `Google Developer` · `Granola` · `GitHub Copilot`
