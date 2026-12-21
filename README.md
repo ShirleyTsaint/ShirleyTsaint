@@ -17,7 +17,7 @@ Building at the intersection of **pre-tax & lifestyle accounts (FSA/HSA/LSA)**, 
 </p>
 
 #### Tech Stack
-- **AI & Developer Ecosystem:** `Google Gemini (Hydrogen,Neon)` · `Google Developer` · `Granola` · `GitHub Copilot`
+- **AI & Developer Ecosystem:** `Google Gemini Studio (Hydrogen,Neon,Helium)` · `Google Developer` · `Granola` · `GitHub Copilot`
 - **Optimization & Prototyping:** `Gurobi OptAI` · `SuperHi` · `Lovable`
 
 ---
