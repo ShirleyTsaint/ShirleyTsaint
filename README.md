@@ -1,7 +1,7 @@
 ### Hi, I'm Shirley 👋
 
 **Product Strategist & Builder | Benefits Design in the Care Economy | NYC**  
-Building at the intersection of **pre-tax & lifestyle accounts (FSA/HSA/LSA)**, point-of-sale (POS) equity, and care economy infrastructure.
+Building at the intersection of **pre-tax & lifestyle accounts (HSA/FSA/LSA)**, point-of-sale (POS) equity, and care economy infrastructure.
 
 ---
 
