@@ -6,7 +6,7 @@ Building at the intersection of **pre-tax & lifestyle accounts (HSA/FSA/LSA)**, 
 ---
 
 #### Currently Exploring
-- **POS & Benefits Infrastructure:** Reducing checkout friction and improving utilization across **FSA, HSA, and LSA** rails.
+- **POS & Benefits Infrastructure:** Reducing checkout friction and improving utilization across **HSA,FSA,and LSA** rails.
 - **Care Economy Systems:** Prototyping lightweight, privacy-conscious workflows for family caregivers and everyday retail.
 - **Applied Optimization:** Using mathematical modeling and rapid prototyping to test real-world benefit and payment flows.
 
